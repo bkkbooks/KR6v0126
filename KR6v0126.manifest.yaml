@@ -1,0 +1,114 @@
+canonical_identifier: bkk:krp/KR6v0126/v1
+canonical_location: https://kanripo.org/bkk/KR6v0126/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說佛名經（二十卷本——卷第八～卷第十）
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW12/ZW12n0099.xml
+    old_id: ZW12n0099
+  edition:
+    short: bkk
+editions:
+- short: 藏外
+  label: 藏外
+  source_xml_id: wit.orig
+- short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0126_000.yaml, hash: 'sha256:a574ae22df1af5064aa3bfb9ec4550b9789c2cc91beb399f86797c0304a694de'}
+  - {seq: 1, filename: KR6v0126_001.yaml, hash: 'sha256:2b09c4f14f3429832da448267239107115147f15eec3592b2fb6fdfa9ff46731'}
+  - {seq: 2, filename: KR6v0126_002.yaml, hash: 'sha256:6ae7aee38eebe07a3266d0b8267e6b0b85be93401071b2f56194ad9ab9249485'}
+  - {seq: 3, filename: KR6v0126_003.yaml, hash: 'sha256:7993d28de1b02a2499fd00fcbe43c1056a0cafb44828ed381334b835d5dffe92'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0126_000.markers.yaml, hash: 'sha256:8ae4a40e996935e39e560aeb3fcbb3b8148827e490d55505ea680dcf5b9f3650'}
+  - {seq: 1, role: markers, filename: assets/KR6v0126_001.markers.yaml, hash: 'sha256:7b7dc9fb16eaa679c0e4fd55025d1dc06d7976f6c769c4577098f3ad85631685'}
+  - {seq: 2, role: markers, filename: assets/KR6v0126_002.markers.yaml, hash: 'sha256:a03e7b7c4018daf35600a679579031aa040b4604fc6f1926ac6483f8d0fe4830'}
+  - {seq: 3, role: markers, filename: assets/KR6v0126_003.markers.yaml, hash: 'sha256:ad5f1b6ed1cf37f0546151f85a00a4f3ddd9aead37b29485baf745fa73dacc15'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0126_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0126_ZW_000-mulu-2
+    span:
+    - front
+    - 184
+    - 184
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0126_ZW_000-mulu-3
+    span:
+    - front
+    - 184
+    - 184
+  label: 卷第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0126_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 5749
+  label: 佛說佛名經卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0126_ZW_001-mulu-1
+    span:
+    - body
+    - 5747
+    - 5747
+  label: 卷第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0126_ZW_002-juan-start
+    span:
+    - body
+    - 0
+    - 7050
+  label: 佛說佛名經卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0126_ZW_002-mulu-1
+    span:
+    - body
+    - 7048
+    - 7048
+  label: 卷第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0126_ZW_003-juan-start
+    span:
+    - body
+    - 0
+    - 6730
+  label: 佛說佛名經卷第十
+  type: juan
+  level: 1
+hash: sha256:f87d3f98e0a5a2eb825ddd7be036d0d91c21bbad66d0dbbfb9b04d9ac9e4cfac
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

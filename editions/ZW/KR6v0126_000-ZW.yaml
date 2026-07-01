@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR6v0126/zw/v1/juan/0
+seq: 0
+front:
+  text: 佛說佛名經二十卷本整理者張麗張磊題解佛說佛名經中國人編撰佛教經典二十卷作者不詳本文獻未為我國歷代經錄所著錄也未為歷代大藏經所收藏外佛教文獻第十輯第十一輯已經發表卷第一至卷第七的整理本本輯發表卷第八至卷第十的整理本今將本文獻底校本情況介紹如下佛說佛名經卷第八底本斯號校本甲本號乙本北敦號丙本號佛說佛名經卷第九底本斯號校本甲本北敦號佛說佛名經卷第十底本北敦號校本甲本北敦號錄文
+  hash: sha256:4afafd21675b0394ff362c3091a1187e91821af67864369241314967bee5ac29
+  markers:
+  - {type: 其他, offset: 0, content: 題解, id: KR6v0126_ZW_000-mulu-1, level: '1'}
+  - {type: 其他, offset: 184, content: 錄文, id: KR6v0126_ZW_000-mulu-2, level: '1'}
+  - {type: 其他, offset: 184, content: 卷第八, id: KR6v0126_ZW_000-mulu-3, level: '2'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說佛名經（二十卷本——卷第八～卷第十）
+  edition:
+    short: zw
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW12/ZW12n0099.xml
+    old_id: ZW12n0099
+hash: sha256:060a6d1b64218b0a5535ba4d260ee85378422f9eca63da1f514af8b14dd1aa17

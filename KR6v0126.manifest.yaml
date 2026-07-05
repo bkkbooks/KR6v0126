@@ -18,15 +18,15 @@ editions:
 - short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0126_000.yaml, hash: 'sha256:a574ae22df1af5064aa3bfb9ec4550b9789c2cc91beb399f86797c0304a694de'}
-  - {seq: 1, filename: KR6v0126_001.yaml, hash: 'sha256:2b09c4f14f3429832da448267239107115147f15eec3592b2fb6fdfa9ff46731'}
-  - {seq: 2, filename: KR6v0126_002.yaml, hash: 'sha256:6ae7aee38eebe07a3266d0b8267e6b0b85be93401071b2f56194ad9ab9249485'}
-  - {seq: 3, filename: KR6v0126_003.yaml, hash: 'sha256:7993d28de1b02a2499fd00fcbe43c1056a0cafb44828ed381334b835d5dffe92'}
+  - {seq: 0, filename: KR6v0126_000.yaml, hash: 'sha256:060a6d1b64218b0a5535ba4d260ee85378422f9eca63da1f514af8b14dd1aa17'}
+  - {seq: 1, filename: KR6v0126_001.yaml, hash: 'sha256:495b4f298899960907c1413a69ba5987c2074a642db8cf65fe54812722254f09'}
+  - {seq: 2, filename: KR6v0126_002.yaml, hash: 'sha256:1cde7bb3f0d9871fa9e246f07f81454c50259f5a95cb5c98c1ae9d8c613f8781'}
+  - {seq: 3, filename: KR6v0126_003.yaml, hash: 'sha256:7038c0537cd112d1bb77714608c83baf588faa8dfe13f0217d282bda7ab14284'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0126_000.markers.yaml, hash: 'sha256:8ae4a40e996935e39e560aeb3fcbb3b8148827e490d55505ea680dcf5b9f3650'}
-  - {seq: 1, role: markers, filename: assets/KR6v0126_001.markers.yaml, hash: 'sha256:7b7dc9fb16eaa679c0e4fd55025d1dc06d7976f6c769c4577098f3ad85631685'}
-  - {seq: 2, role: markers, filename: assets/KR6v0126_002.markers.yaml, hash: 'sha256:a03e7b7c4018daf35600a679579031aa040b4604fc6f1926ac6483f8d0fe4830'}
-  - {seq: 3, role: markers, filename: assets/KR6v0126_003.markers.yaml, hash: 'sha256:ad5f1b6ed1cf37f0546151f85a00a4f3ddd9aead37b29485baf745fa73dacc15'}
+  - {seq: 0, role: markers, filename: assets/KR6v0126_000.markers.yaml, hash: 'sha256:84fd18a1deff5618f4a4e893eae32020a4831374d33926d856c8e5d2ea3f483c'}
+  - {seq: 1, role: markers, filename: assets/KR6v0126_001.markers.yaml, hash: 'sha256:b56653287adaeda5c8b91f6aea41391bdd026aa262094d138b6d5aae7674860e'}
+  - {seq: 2, role: markers, filename: assets/KR6v0126_002.markers.yaml, hash: 'sha256:61ec56f8130d1148b3755ac975e1cbe08c4041dd43c6241c38c091905e0e398f'}
+  - {seq: 3, role: markers, filename: assets/KR6v0126_003.markers.yaml, hash: 'sha256:7b3bd038c3634301cbd6523cc06a370a758c119737832e25d4f2e416f7fcc6f6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -108,7 +108,4 @@ table_of_contents:
   label: 佛說佛名經卷第十
   type: juan
   level: 1
-hash: sha256:f87d3f98e0a5a2eb825ddd7be036d0d91c21bbad66d0dbbfb9b04d9ac9e4cfac
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b4b68f534eb10f33951adbe2d7c4c2ef7d9f6287b85028ad82201ec1b8f44a42

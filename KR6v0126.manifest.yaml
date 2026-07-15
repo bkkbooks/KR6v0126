@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0126/v1
 canonical_location: https://kanripo.org/bkk/KR6v0126/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說佛名經（二十卷本——卷第八～卷第十）
   source:
@@ -18,15 +18,15 @@ editions:
 - short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0126_000.yaml, hash: 'sha256:060a6d1b64218b0a5535ba4d260ee85378422f9eca63da1f514af8b14dd1aa17'}
-  - {seq: 1, filename: KR6v0126_001.yaml, hash: 'sha256:495b4f298899960907c1413a69ba5987c2074a642db8cf65fe54812722254f09'}
-  - {seq: 2, filename: KR6v0126_002.yaml, hash: 'sha256:1cde7bb3f0d9871fa9e246f07f81454c50259f5a95cb5c98c1ae9d8c613f8781'}
-  - {seq: 3, filename: KR6v0126_003.yaml, hash: 'sha256:7038c0537cd112d1bb77714608c83baf588faa8dfe13f0217d282bda7ab14284'}
+  - {seq: 0, filename: KR6v0126_000.yaml, hash: 'sha256:3a47c2b982d7f45656bca77438db4875deed52ecf8ca03f90080af6628556775'}
+  - {seq: 1, filename: KR6v0126_001.yaml, hash: 'sha256:8cd9ce41f084dd3c533d64b4e9dc204cd45b5368833a04f7dbabb92682276d51'}
+  - {seq: 2, filename: KR6v0126_002.yaml, hash: 'sha256:30e6c48fab12537827ef5418ee3c34c1799c05fd8a6bead893a951e35e93a4e1'}
+  - {seq: 3, filename: KR6v0126_003.yaml, hash: 'sha256:c34c097cb0b3a78f0d44d5a06439ed43085ecf88b2867529089e7bb37ec01164'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0126_000.markers.yaml, hash: 'sha256:84fd18a1deff5618f4a4e893eae32020a4831374d33926d856c8e5d2ea3f483c'}
-  - {seq: 1, role: markers, filename: assets/KR6v0126_001.markers.yaml, hash: 'sha256:b56653287adaeda5c8b91f6aea41391bdd026aa262094d138b6d5aae7674860e'}
-  - {seq: 2, role: markers, filename: assets/KR6v0126_002.markers.yaml, hash: 'sha256:61ec56f8130d1148b3755ac975e1cbe08c4041dd43c6241c38c091905e0e398f'}
-  - {seq: 3, role: markers, filename: assets/KR6v0126_003.markers.yaml, hash: 'sha256:7b3bd038c3634301cbd6523cc06a370a758c119737832e25d4f2e416f7fcc6f6'}
+  - {seq: 0, role: markers, filename: assets/KR6v0126_000.markers.yaml, hash: 'sha256:ff9199ebaf7c64c0602dfaa327385f0fb568c6f9cd9df3c4f9fa913ccc905f18'}
+  - {seq: 1, role: markers, filename: assets/KR6v0126_001.markers.yaml, hash: 'sha256:8e8fd90491a6e3d1cf763f3d9ffa4074561773071f1db60aeeb47018f1904426'}
+  - {seq: 2, role: markers, filename: assets/KR6v0126_002.markers.yaml, hash: 'sha256:8d9f1b00e6fc9b7c7267854f2d43a52bd0e02879402d54e276161e3b64372281'}
+  - {seq: 3, role: markers, filename: assets/KR6v0126_003.markers.yaml, hash: 'sha256:25ef8531f75902bc239c1f4a3388e0483d14531dcf276c7a2b24d22e3cafa756'}
 table_of_contents:
 - ref:
     seq: 0
@@ -108,4 +108,7 @@ table_of_contents:
   label: 佛說佛名經卷第十
   type: juan
   level: 1
-hash: sha256:b4b68f534eb10f33951adbe2d7c4c2ef7d9f6287b85028ad82201ec1b8f44a42
+hash: sha256:7489d26d9155960f266fa149e0595bb55f35e845fa237600d88331daf1fb12bc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -19,12 +19,12 @@ metadata:
     short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0126_000-ZW.yaml, hash: 'sha256:060a6d1b64218b0a5535ba4d260ee85378422f9eca63da1f514af8b14dd1aa17'}
+  - {seq: 0, filename: KR6v0126_000-ZW.yaml, hash: 'sha256:b8af050b40a63a3ebfdefc8f2dacaa54aa5998773fcb458520cc15f1381129a8'}
   - {seq: 1, filename: KR6v0126_001-ZW.yaml, hash: 'sha256:495b4f298899960907c1413a69ba5987c2074a642db8cf65fe54812722254f09'}
   - {seq: 2, filename: KR6v0126_002-ZW.yaml, hash: 'sha256:1cde7bb3f0d9871fa9e246f07f81454c50259f5a95cb5c98c1ae9d8c613f8781'}
   - {seq: 3, filename: KR6v0126_003-ZW.yaml, hash: 'sha256:7038c0537cd112d1bb77714608c83baf588faa8dfe13f0217d282bda7ab14284'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0126_000-ZW.markers.yaml, hash: 'sha256:8031e8c501bd2065d3b97db354fcd0ca2f5592c11cee5248f5c72bd1ed87fdcc'}
+  - {seq: 0, role: markers, filename: assets/KR6v0126_000-ZW.markers.yaml, hash: 'sha256:e6b7515cdcf79a00c3878e58b8dd188178249eda7eebda9e86d87cdae58758ac'}
   - {seq: 1, role: markers, filename: assets/KR6v0126_001-ZW.markers.yaml, hash: 'sha256:9413a7deec3ac3b21d55a628f9c47b481888a6cc0a830b999500ee8b5d28fd92'}
   - {seq: 2, role: markers, filename: assets/KR6v0126_002-ZW.markers.yaml, hash: 'sha256:f18186e4b74cedd2570668c5dce6497a431f59935b15a2c9a2e39bedc0907c8c'}
   - {seq: 3, role: markers, filename: assets/KR6v0126_003-ZW.markers.yaml, hash: 'sha256:edde439e7293e5010f708231227ff74ddc07e8319ae4b64de52ebebee7c1b8ec'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0126_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0126_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 184
     - 184
   label: 錄文
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0126_ZW_000-mulu-3
     span:
-    - front
+    - body
     - 184
     - 184
   label: 卷第八
@@ -109,4 +109,4 @@ table_of_contents:
   label: 佛說佛名經卷第十
   type: juan
   level: 1
-hash: sha256:70feca3855f397c5e09b0626711e04fa07d3685ba364b1b1448998683144165f
+hash: sha256:e3c592d17a0bf2452e452d070ed396ce96316cc17fc5484bdd291a3888138820

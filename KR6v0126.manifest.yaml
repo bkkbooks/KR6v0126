@@ -18,12 +18,12 @@ editions:
 - short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0126_000.yaml, hash: 'sha256:3a47c2b982d7f45656bca77438db4875deed52ecf8ca03f90080af6628556775'}
+  - {seq: 0, filename: KR6v0126_000.yaml, hash: 'sha256:c6f2e224aabbfb43fd18975a338c58f7d0c32f54081dcc6bb32b2fd2c86f4247'}
   - {seq: 1, filename: KR6v0126_001.yaml, hash: 'sha256:8cd9ce41f084dd3c533d64b4e9dc204cd45b5368833a04f7dbabb92682276d51'}
   - {seq: 2, filename: KR6v0126_002.yaml, hash: 'sha256:30e6c48fab12537827ef5418ee3c34c1799c05fd8a6bead893a951e35e93a4e1'}
   - {seq: 3, filename: KR6v0126_003.yaml, hash: 'sha256:c34c097cb0b3a78f0d44d5a06439ed43085ecf88b2867529089e7bb37ec01164'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0126_000.markers.yaml, hash: 'sha256:ff9199ebaf7c64c0602dfaa327385f0fb568c6f9cd9df3c4f9fa913ccc905f18'}
+  - {seq: 0, role: markers, filename: assets/KR6v0126_000.markers.yaml, hash: 'sha256:c9bf05de91afd95f9f88b0fe16c656bc6044a007aff0eb701e5783c97f5cc2fe'}
   - {seq: 1, role: markers, filename: assets/KR6v0126_001.markers.yaml, hash: 'sha256:8e8fd90491a6e3d1cf763f3d9ffa4074561773071f1db60aeeb47018f1904426'}
   - {seq: 2, role: markers, filename: assets/KR6v0126_002.markers.yaml, hash: 'sha256:8d9f1b00e6fc9b7c7267854f2d43a52bd0e02879402d54e276161e3b64372281'}
   - {seq: 3, role: markers, filename: assets/KR6v0126_003.markers.yaml, hash: 'sha256:25ef8531f75902bc239c1f4a3388e0483d14531dcf276c7a2b24d22e3cafa756'}
@@ -32,7 +32,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0126_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -42,7 +42,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0126_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 184
     - 184
   label: 錄文
@@ -52,7 +52,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0126_ZW_000-mulu-3
     span:
-    - front
+    - body
     - 184
     - 184
   label: 卷第八
@@ -108,7 +108,7 @@ table_of_contents:
   label: 佛說佛名經卷第十
   type: juan
   level: 1
-hash: sha256:7489d26d9155960f266fa149e0595bb55f35e845fa237600d88331daf1fb12bc
+hash: sha256:65a44c1fc2f07fc125790d72cbb8302f39b38d0131e549e0131d034c80b5f8b0
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
